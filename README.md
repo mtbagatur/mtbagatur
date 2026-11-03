@@ -24,4 +24,4 @@ DevOps / SRE / MLOps engineer based in Bursa, Türkiye. I build and operate deli
 - [Building a Production-Ready MLOps System from Scratch](https://medium.com/@mtbagatur/building-a-production-ready-mlops-system-from-scratch-4d91f75be673)
 
 ## Find me
-[LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur) · [X](https://x.com/mtbagatur)
+[LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur)
