@@ -1,12 +1,15 @@
 # Hi, I'm Taha 👋
 
-DevOps / SRE / MLOps engineer based in Bursa, Türkiye. I build and operate delivery pipelines and container platforms, and I like taking ML models from a notebook to a monitored production service.
+Platform engineer (DevOps / MLOps) based in Bursa, Türkiye. I run AI in production and keep it honest: LLM serving, RAG, Kubernetes, observability and edge GPU fleets. I write up what I measure at [tahabagatur.com](https://tahabagatur.com).
 
-**Latest:** [redteam-check](https://github.com/mtbagatur/redteam-check), black-box red-team checks for LLM chat endpoints: 40 attacks, a report a product owner can read and a JUnit file CI can gate on. Its test bed is [llm-prod-readiness-kit](https://github.com/mtbagatur/llm-prod-readiness-kit).
+**Latest:** [ulak](https://github.com/mtbagatur/ulak), answer your coding agents from your phone; your yes is bound to the exact screen you read. [bekci](https://github.com/mtbagatur/bekci), a guard hook for Claude Code and Codex that made 223 decisions in its first 8 days. [redteam-check](https://github.com/mtbagatur/redteam-check), 40 black-box attacks against an LLM chatbot with a JUnit gate for CI.
 
 ## Featured projects
 | Project | What it shows |
 |---|---|
+| [ulak](https://github.com/mtbagatur/ulak) | Answer Claude Code, Codex and Antigravity agents from your phone over your own Tailscale: no terminal, no account, no relay |
+| [bekci](https://github.com/mtbagatur/bekci) | PreToolUse guard hook for Claude Code and Codex: deny/ask rules for risky shell and file actions |
+| [open-ops-lab](https://github.com/mtbagatur/open-ops-lab) | Live DevOps/MLOps lab: kind + kube-prometheus-stack, a mini-AIOps alert correlator with prompt-injection tests, and EKS Terraform |
 | [redteam-check](https://github.com/mtbagatur/redteam-check) | Prompt leaks, instruction override, unsafe links, data exposure and unauthorised commitments, tested against a staging chatbot with a readable report and a JUnit gate for CI |
 | [llm-prod-readiness-kit](https://github.com/mtbagatur/llm-prod-readiness-kit) | A small RAG service used as a test bed for tracing, evaluation gates, latency, fallbacks, cost per answer and safety |
 | [llm-serving-loadlab](https://github.com/mtbagatur/llm-serving-loadlab) | Load-test and analysis kit: is the LLM slow because of load or prompt length? Ends in a one-page decision memo |
@@ -21,7 +24,8 @@ DevOps / SRE / MLOps engineer based in Bursa, Türkiye. I build and operate deli
 
 ## Writing
 - [I attacked my own RAG bot](https://tahabagatur.com/notes/red-team-my-own-rag-bot)
-- [Building a Production-Ready MLOps System from Scratch](https://medium.com/@mtbagatur/building-a-production-ready-mlops-system-from-scratch-4d91f75be673)
+- [My coding agents triggered 223 safety decisions in 8 days](https://tahabagatur.com/notes/bekci-agent-security)
+- [Building a Production-Shaped MLOps Reference Setup from Scratch](https://medium.com/@mtbagatur/building-a-production-ready-mlops-system-from-scratch-4d91f75be673)
 
 ## Find me
-[LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur)
+[tahabagatur.com](https://tahabagatur.com) · [X](https://x.com/mtbagatur) · [LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur)
