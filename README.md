@@ -39,4 +39,4 @@ Session chair at ICOLES 2023.
 
 ## Elsewhere
 
-[tahabagatur.com](https://tahabagatur.com) · [LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur) · [X](https://x.com/mtbagatur) · [Hugging Face](https://huggingface.co/mtbagatur)
+[tahabagatur.com](https://tahabagatur.com) · [LinkedIn](https://www.linkedin.com/in/mtbagatur) · [Medium](https://medium.com/@mtbagatur) · [X](https://x.com/mtbagatur) · [Hugging Face](https://huggingface.co/mtbagatur) · [Kaggle](https://www.kaggle.com/mtbagatur)
