@@ -4,6 +4,13 @@ Platform engineer (DevOps / MLOps). I run AI in production and keep it honest.
 
 I work on the part after the model answers: what each answer costs, how the system fails under load or attack, and how to roll back a bad change. The repos pinned below are tools I built on my own time and run on my own machines.
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,terraform,docker,prometheus,grafana,githubactions,aws,linux,py&theme=dark">
+  <img src="https://skillicons.dev/icons?i=kubernetes,terraform,docker,prometheus,grafana,githubactions,aws,linux,py&theme=light" alt="Kubernetes, Terraform, Docker, Prometheus, Grafana, GitHub Actions, AWS, Linux, Python">
+</picture>
+</p>
+
 ## How I work
 
 - **Measure before deciding.** Slow LLM? First find out whether it is load or prompt length, then pick the fix. See [llm-serving-loadlab](https://github.com/mtbagatur/llm-serving-loadlab#what-id-tell-the-customer)
